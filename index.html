@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Hospital System</title>
+        <link rel="stylesheet" href="style.css">
+        <style>
+            a{
+                color: #2b7cff;
+            }
+            a:hover{
+                color: darkblue ;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+
+        <img src="logo.png" alt="Doctor" class="icon">
+        <h2>Hospital Management System</h2>
+        <form class="box" method="post" action="http://localhost/Hospitalweb_project/patients.php">
+            <h3>Add Patient</h3>
+            <input type="text" name="pname" placeholder="Patient Name" required>
+            <input type="text" name="pcontact" placeholder="Contact" required>
+            <button onclick="addPatient()" name="add_patient">Save</button>
+        </form>
+
+        <form class="box"  method="post" action="http://localhost/Hospitalweb_project/doctors.php">
+            <h3>Add Doctor</h3>
+            <input type="text" name="dname" placeholder="Doctor Name" required>
+            <input type="text" name="dspec" placeholder="Specialization" required>
+            <button onclick="addDoctor()" name="add_doctor">Save</button>
+        </form>
+
+        <form class="box" method="post" action="http://localhost/Hospitalweb_project/appointments.php">
+            <h3>Book Appointment</h3>
+            <input type="number" name="pid" placeholder="Patient ID" required>
+            <input type="number" name="did" placeholder="Doctor ID" required>
+            <input type="date" name="date" required>
+            <button onclick="addAppointment()" name="book_appointment">Book</button>
+        </form>
+
+        <form class="box" method="post" action="http://localhost/Hospitalweb_project/appointments.php">
+            <h3>Remove Appointment</h3>
+            <input type="number" name="aid" placeholder="Appointment ID" required>
+            <button onclick="deleteAppointment()" name="delete">Remove</button>
+        </form>
+
+
+        <button class="logout" onclick="logout()">Logout</button>
+
+        <footer>
+            &copy; 2025-2026 Hospital Management System
+        </footer>
+        </br>
+            <a href="mailto:emergency@hospital.com">Emergency email</a>
+        </br>
+            <a href="tel:112">Emergency Call</a>
+        </div>
+
+        <script src="script.js"></script>
+
+    </body>
+</html>
